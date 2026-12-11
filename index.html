@@ -50,8 +50,7 @@
   <header class="site-header text-white sticky top-0 z-40">
     <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
       <a href="index.html" class="flex items-center gap-2">
-        <img src="assets/logo-transparent.png" alt="German Learning Hub" class="h-10 w-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-        <span class="hidden font-bold text-lg text-orange-500">GLH</span>
+        <span class="brand-mark" aria-label="German Learning Hub"><strong>GLH</strong><span><b>GERMAN</b><b>LEARNING HUB</b></span></span>
       </a>
       <button id="nav-toggle" class="md:hidden p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Menu">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -60,54 +59,69 @@
         <a href="index.html" class="px-3 py-2 rounded-lg text-orange-500 font-medium bg-white/5">Home</a>
         <a href="about.html" class="px-3 py-2 rounded-lg hover:text-orange-500 hover:bg-white/5 transition-colors">About</a>
         <a href="courses.html" class="px-3 py-2 rounded-lg hover:text-orange-500 hover:bg-white/5 transition-colors">Courses</a>
-        <a href="achievements.html" class="px-3 py-2 rounded-lg hover:text-orange-500 hover:bg-white/5 transition-colors">Achievements</a>
-        <a href="courses.html#courses" class="nav-apply px-4 py-2 rounded-lg">Apply Now</a>
+        <a href="about.html#faculty" class="px-3 py-2 rounded-lg hover:text-orange-500 hover:bg-white/5 transition-colors">Faculty</a>
         <a href="contact.html" class="px-3 py-2 rounded-lg hover:text-orange-500 hover:bg-white/5 transition-colors">Contact</a>
-        <button id="lang-toggle" class="md:ml-2 px-3 py-2 rounded-lg bg-orange-500/10 hover:bg-orange-500/20 text-orange-500 transition-colors flex items-center gap-2 mt-2 md:mt-0" aria-label="Toggle Language">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
-          <span id="lang-toggle-text" class="font-bold">EN</span>
-        </button>
+        <a href="courses.html#courses" class="nav-apply px-4 py-2 rounded-lg ml-2">Enroll Now <span aria-hidden="true">→</span></a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero-gradient text-white py-24 md:py-32 px-4 relative">
-      <div class="max-w-4xl mx-auto text-center relative z-10">
-        <p class="section-label mb-4">Islamabad · In-person & online</p>
-        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-5">Welcome to GLH!</h1>
-        <p class="text-xl md:text-2xl font-extrabold mb-4 max-w-2xl mx-auto">Your German era starts here</p>
-        <p class="text-lg text-white/90 mb-10 max-w-2xl mx-auto">Build your German step by step, from your first words at A1 to confident communication at B2.</p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="courses.html" class="btn-primary">Explore Courses</a>
-          <a href="https://wa.me/923348531900" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-7 py-3.5 font-bold text-white border-2 border-white/70 rounded-xl hover:bg-white hover:text-black transition-all duration-200">Ask us on WhatsApp</a>
+    <section class="hero-gradient px-4 relative">
+      <div class="max-w-6xl mx-auto flex items-center min-h-[440px] relative z-10">
+        <div class="hero-copy py-12 lg:py-8">
+          <p class="hero-kicker mb-5">GERMAN LEARNING HUB · ISLAMABAD</p>
+          <h1 class="hero-title text-5xl lg:text-[58px] font-extrabold leading-[1.02] tracking-tight mb-5">Learn German.<br><span>Open a World of Opportunities.</span></h1>
+          <p class="text-[15px] text-gray-700 mb-4 max-w-xl leading-[1.55]">Take the first step towards your future in Germany with quality German language education. At German Learning Hub, we combine structured language courses, dedicated instruction and cultural understanding to prepare you for opportunities beyond borders.</p>
+          <p class="text-[14px] text-gray-700 mb-7 max-w-xl leading-[1.55]">Whether you are pursuing Ausbildung, higher education, career opportunities or a new life in Germany, we help you develop the language proficiency, confidence and cultural awareness to move forward.</p>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="courses.html" class="btn-primary">Explore Our Courses</a>
+            <a href="courses.html#courses" class="hero-outline-button">Enroll Now</a>
+          </div>
         </div>
-        <a href="https://www.instagram.com/germanlearninghub/" target="_blank" rel="noopener noreferrer" class="inline-block mt-5 text-white font-bold underline underline-offset-4">Follow GLH on Instagram</a>
+      </div>
+    </section>
+
+    <section class="bg-white border-b border-purple-100 px-4" aria-label="Key academic offerings">
+      <div class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-purple-100 min-h-[120px] items-center">
+        <div class="home-highlight py-5 px-5">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 7h9c2 0 3 1 3 3v15c0-2-1-3-3-3H4V7Zm24 0h-9c-2 0-3 1-3 3v15c0-2 1-3 3-3h9V7Z"/><path d="M16 10v15"/></svg>
+          <div><strong class="block text-black text-[17px]">A1–B2 German Courses</strong><span class="text-gray-600 text-sm">Structured language programmes</span></div>
+        </div>
+        <div class="home-highlight py-5 px-5">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m3 12 13-7 13 7-13 7-13-7Z"/><path d="M8 15v7c4 3 12 3 16 0v-7M29 12v9"/></svg>
+          <div><strong class="block text-black text-[17px]">Dedicated Instruction</strong><span class="text-gray-600 text-sm">Focused academic learning</span></div>
+        </div>
+        <div class="home-highlight py-5 px-5">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4c4 4 6 8 6 12s-2 8-6 12c-4-4-6-8-6-12s2-8 6-12Z"/></svg>
+          <div><strong class="block text-black text-[17px]">Language & Cultural Preparation</strong><span class="text-gray-600 text-sm">Preparing you for life in Germany</span></div>
+        </div>
+        <div class="home-highlight py-5 px-5">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="18" rx="2"/><path d="M10 28h12M16 24v4M7 10h18"/></svg>
+          <div><strong class="block text-black text-[17px]">Flexible Learning</strong><span class="text-gray-600 text-sm">Online and on-campus classes</span></div>
+        </div>
       </div>
     </section>
 
     <section class="section-light py-16 px-4" aria-labelledby="welcome-title">
       <div class="max-w-5xl mx-auto">
-        <div class="max-w-3xl mx-auto text-center mb-10">
-          <p class="section-label">A language for new beginnings</p>
-          <h2 id="welcome-title" class="text-3xl md:text-4xl font-extrabold mb-4">Learn with purpose. Grow with confidence.</h2>
-          <p class="text-gray-700 text-lg leading-relaxed">German can open doors to new conversations, cultures, and possibilities. GLH offers a structured A1–B2 learning path to help you take the next step at your own pace.</p>
+        <div class="grid md:grid-cols-2 gap-8 items-center mb-12">
+          <img src="assets/images/photo1.jpg" alt="German Learning Hub classroom" class="w-full h-72 object-cover rounded-3xl shadow-xl">
+          <div>
+            <p class="section-label">GET TO KNOW US</p>
+            <h2 id="welcome-title" class="text-3xl md:text-4xl font-extrabold mb-4">Bridging Languages.<br><span class="text-gradient-brand">Connecting Futures.</span></h2>
+            <p class="text-gray-700 text-lg leading-relaxed mb-4">German Learning Hub (GLH) is a German language institute based in Islamabad, Pakistan, dedicated to providing quality German language education to individuals aspiring to study, work and build their futures in Germany.</p>
+            <p class="text-gray-700 leading-relaxed mb-5">Through structured programmes from A1 to B2, dedicated instruction and a comprehensive teaching approach, we help students develop proficiency in speaking, listening, reading and writing.</p>
+            <a href="about.html" class="btn-primary">Discover More About GLH</a>
+          </div>
         </div>
-        <div class="grid md:grid-cols-3 gap-5">
-          <article class="home-feature">
-            <h3 class="text-xl font-extrabold mb-2">About GLH</h3>
-            <p class="text-gray-700 leading-relaxed mb-4">German Learning Hub is an Islamabad-based academy offering German classes from beginner A1 through upper-intermediate B2, with in-person and online options.</p>
-            <a href="about.html" class="font-bold text-orange-500 hover:underline">Meet our founders &amp; team</a>
-          </article>
-          <article class="home-feature">
-            <h3 class="text-xl font-extrabold mb-2">Our mission</h3>
-            <p class="text-gray-700 leading-relaxed">We aim to make German learning clear, practical, and encouraging—so learners can build real-world language skills for study, work, travel, and personal growth.</p>
-          </article>
-          <article class="home-feature">
-            <h3 class="text-xl font-extrabold mb-2">Your opportunities</h3>
-            <p class="text-gray-700 leading-relaxed mb-4">Grow your confidence, connect across cultures, and explore where German could take you. Your next opportunity starts with a conversation.</p>
-            <a href="courses.html" class="font-bold text-orange-500 hover:underline">Find your level</a>
-          </article>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div class="stat-box"><p class="stat-value">2019</p><p class="text-sm text-gray-600">Journey Began</p></div>
+          <div class="stat-box"><p class="stat-value">1,000+</p><p class="text-sm text-gray-600">Alumni Worldwide</p></div>
+          <div class="stat-box"><p class="stat-value">100+</p><p class="text-sm text-gray-600">Current Students</p></div>
+          <div class="stat-box"><p class="stat-value">~200</p><p class="text-sm text-gray-600">Alumni in Ausbildung</p></div>
+          <div class="stat-box"><p class="stat-value">8–12</p><p class="text-sm text-gray-600">Students per Class</p></div>
+          <div class="stat-box"><p class="stat-value">A1–B2</p><p class="text-sm text-gray-600">German Levels</p></div>
         </div>
       </div>
     </section>

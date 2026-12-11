@@ -1,5 +1,5 @@
 /* German Learning Hub – UI design system */
-@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&family=Lilita+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
   --orange: #a928ad;
@@ -19,7 +19,7 @@
 }
 
 body {
-  font-family: 'DM Sans', 'Trebuchet MS', sans-serif;
+  font-family: 'Inter', sans-serif;
   color: var(--black);
   background: var(--gray-50);
 }
@@ -27,19 +27,19 @@ body {
 h1,
 h2,
 h3 {
-  font-family: 'Lilita One', 'DM Sans', sans-serif;
-  font-weight: 400;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-weight: 700;
 }
 
 .section-label,
 .team-tag,
 .team-details dt {
-  font-family: 'Fredoka', 'DM Sans', sans-serif;
+  font-family: 'Inter', sans-serif;
 }
 
 .team-name {
-  font-family: 'Abril Fatface', 'DM Sans', serif;
-  font-weight: 400;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-weight: 700;
 }
 
 .about-hero {
@@ -168,29 +168,137 @@ h3 {
 
 /* Hero */
 .hero-gradient {
-  background: linear-gradient(115deg, #8b2fd1 0%, #c534bb 48%, #ff765e 100%);
+  background:
+    linear-gradient(90deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.88) 48%, rgba(255,250,248,0.82) 100%),
+    radial-gradient(circle at 82% 30%, rgba(233,86,165,0.12), transparent 30%);
   position: relative;
   overflow: hidden;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #792d98;
+  line-height: 1;
+}
+
+.brand-mark strong {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 2rem;
+  font-style: normal;
+  letter-spacing: -0.06em;
+  border-bottom: 5px solid #ff765e;
+}
+
+.brand-mark > span {
+  display: grid;
+  padding-left: 0.55rem;
+  border-left: 1px solid #792d98;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+}
+
+.brand-mark b {
+  display: block;
 }
 
 .hero-gradient::before {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgba(255,255,255,0.14) 1px, transparent 1px);
-  background-size: 22px 22px;
+  background-image: url('../images/neon-mosque-monument-skyline.png');
+  background-size: cover;
+  background-position: right 58%;
+  background-repeat: no-repeat;
+  opacity: 0.14;
+  z-index: 0;
   pointer-events: none;
 }
 
 .hero-gradient::after {
   content: '';
   position: absolute;
-  top: -55%;
-  right: -15%;
-  width: 70%;
-  height: 160%;
-  background: radial-gradient(ellipse, rgba(255,255,255,0.24) 0%, transparent 62%);
+  right: -8%;
+  bottom: -42px;
+  width: 62%;
+  height: 76px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #c795e8, #b63bc5 48%, #ff9a74);
+  transform: rotate(-2deg);
+  opacity: 0.95;
+  z-index: 2;
   pointer-events: none;
+}
+
+.hero-copy {
+  max-width: 720px;
+  position: relative;
+  z-index: 3;
+  padding-right: 1rem;
+}
+
+.hero-kicker {
+  display: inline-block;
+  color: #792d98;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  padding: 0.3rem 0.2rem 0.3rem 0.75rem;
+  border-left: 4px solid #ff765e;
+  background: linear-gradient(90deg, #f3e5f5, transparent);
+}
+
+.hero-title {
+  color: #302044;
+}
+
+.hero-title span {
+  background: linear-gradient(100deg, #792d98 0%, #a928ad 48%, #ff765e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-skyline {
+  box-shadow: 0 24px 55px rgba(63, 19, 89, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.hero-outline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  padding: 0.875rem 1.75rem;
+  font-weight: 700;
+  color: #792d98;
+  border: 2px solid #792d98;
+  border-radius: 9999px;
+  background: #fff;
+  transition: all 0.15s ease;
+}
+
+.hero-outline-button:hover {
+  color: #fff;
+  background: #792d98;
+}
+
+.home-highlight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.home-highlight svg {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  fill: none;
+  stroke: #792d98;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* Section titles */
@@ -417,23 +525,6 @@ h3 {
   border-bottom: 1px solid var(--gray-200);
 }
 
-.hero-gradient .section-label {
-  color: #fff3a8;
-}
-
-.hero-gradient h1 {
-  text-shadow: 0 3px 22px rgba(70, 19, 92, 0.2);
-}
-
-.hero-gradient .btn-primary {
-  color: #792d98;
-  background: #fff;
-  box-shadow: 0 8px 24px rgba(68, 23, 89, 0.18);
-}
-
-.hero-gradient .btn-primary:hover {
-  background: #fff6f1;
-}
 
 .btn-primary,
 .nav-apply {
@@ -517,6 +608,18 @@ h3 {
   background: #f6e4f6;
   font-size: 0.8rem;
   font-weight: 800;
+}
+
+.text-gradient-light {
+  color: #fff;
+  text-shadow: 0 3px 22px rgba(70, 19, 92, 0.18);
+}
+
+.text-gradient-brand {
+  background: linear-gradient(110deg, #7d2b99, #a928ad 55%, #e956a5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .social-quick-links {
