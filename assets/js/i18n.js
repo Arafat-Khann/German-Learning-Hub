@@ -26,7 +26,7 @@ const translations = {
     "Find your level": "Find your level",
     "Learning German can help you connect with new people and cultures, prepare for future study or career plans, and communicate with greater confidence. Our A1–B2 learning path gives you a place to begin and a next level to work toward.": "Learning German can help you connect with new people and cultures, prepare for future study or career plans, and communicate with greater confidence. Our A1–B2 learning path gives you a place to begin and a next level to work toward.",
     "Explore German courses": "Explore German courses",
-    "2 months · 55 sessions": "2 months · 55 sessions",
+    "2.5 months · 55 sessions": "2.5 months · 55 sessions",
     "3 months · 60 sessions": "3 months · 60 sessions",
     "PKR 50,000": "PKR 50,000",
     "PKR 60,000": "PKR 60,000",
@@ -119,51 +119,9 @@ const translations = {
     "Focus on your pace and goals.": "Focus on your pace and goals.",
     "✓ Structured A1–B2 curriculum aligned with international standards": "✓ Structured A1–B2 curriculum aligned with international standards",
     "✓ Small batches for better attention": "✓ Small batches for better attention",
-    "✓ Physical and online classes": "✓ Physical and online classes",
+    "✓ On-campus and online classes": "✓ On-campus and online classes",
     "✓ Certificate on completion": "✓ Certificate on completion",
     "✓ Support for exam preparation": "✓ Support for exam preparation",
-
-    // Courses Page
-    "Curriculum": "Curriculum",
-    "Our Courses": "Our Courses",
-    "Choose your level from A1 (beginner) to B2 (upper intermediate). Each course includes structured lessons and practice.": "Choose your level from A1 (beginner) to B2 (upper intermediate). Each course includes structured lessons and practice.",
-    "Beginner": "Beginner",
-    "A1 German": "A1 German",
-    "Learn basics: greetings, numbers, simple sentences, and everyday vocabulary.": "Learn basics: greetings, numbers, simple sentences, and everyday vocabulary.",
-    "View Details": "View Details",
-    "Elementary": "Elementary",
-    "A2 German": "A2 German",
-    "Build on A1 with more grammar, common situations, and short texts.": "Build on A1 with more grammar, common situations, and short texts.",
-    "Intermediate": "Intermediate",
-    "B1 German": "B1 German",
-    "Discuss familiar topics, understand main points of clear standard input.": "Discuss familiar topics, understand main points of clear standard input.",
-    "Upper intermediate": "Upper intermediate",
-    "B2 German": "B2 German",
-    "Fluency in most situations, abstract topics, and detailed texts.": "Fluency in most situations, abstract topics, and detailed texts.",
-
-    // Specific Course Pages
-    "A1 German Course": "A1 German Course",
-    "A2 German Course": "A2 German Course",
-    "B1 German Course": "B1 German Course",
-    "B2 German Course": "B2 German Course",
-    "Physical Classes": "Physical Classes",
-    "Currently Ongoing Batches": "Currently Ongoing Batches",
-    "Morning: 9:30 to 11:30": "Morning: 9:30 to 11:30",
-    "Afternoon: 11:30 to 1:30": "Afternoon: 11:30 to 1:30",
-    "Evening: 3:30 to 5:30": "Evening: 3:30 to 5:30",
-    "Morning 1: 9:30 to 11:30": "Morning 1: 9:30 to 11:30",
-    "Morning 2: 9:30 to 11:30": "Morning 2: 9:30 to 11:30",
-    "Online Classes": "Online Classes",
-    "Online classes available anytime.": "Online classes available anytime.",
-    "Apply Physical": "Apply Physical",
-    "Apply Online": "Apply Online",
-    "New Batch Starts From ": "New Batch Starts From ",
-    " (Timings - ": " (Timings - ",
-    "New Batch starts soon": "New Batch starts soon",
-    ". Admission test for A2 is on ": ". Admission test for A2 is on ",
-    "A1 New Batch Starts from 24th Feb": "A1 New Batch Starts from 24th Feb",
-    "New Batch will start from ": "New Batch will start from ",
-    ".": ".",
 
     // Achievements
     "Our impact": "Our impact",
@@ -219,8 +177,8 @@ const translations = {
     "Find your level": "Finde dein Niveau",
     "Learning German can help you connect with new people and cultures, prepare for future study or career plans, and communicate with greater confidence. Our A1–B2 learning path gives you a place to begin and a next level to work toward.": "Deutschlernen kann dir helfen, neue Menschen und Kulturen kennenzulernen, dich auf Studium oder Beruf vorzubereiten und sicherer zu kommunizieren. Unser Lernweg von A1 bis B2 bietet dir einen Einstieg und ein nächstes Ziel.",
     "Explore German courses": "Deutschkurse entdecken",
-    "2 months · 55 sessions": "2 Monate · 55 Unterrichtseinheiten",
-    "3 months · 60 sessions": "3 Monate · 60 Unterrichtseinheiten",
+    "2.5 months · 55 sessions": "2,5 Monate · 55 Termine",
+    "3 months · 60 sessions": "3 Monate · 60 Termine",
     "PKR 50,000": "50.000 PKR",
     "PKR 60,000": "60.000 PKR",
     "Compare the course duration and fees, then explore the level that fits your goals.": "Vergleiche Kursdauer und Gebühren und entdecke das Niveau, das zu deinen Zielen passt.",
@@ -312,51 +270,88 @@ const translations = {
     "Focus on your pace and goals.": "Fokus auf Ihr Tempo und Ihre Ziele.",
     "✓ Structured A1–B2 curriculum aligned with international standards": "✓ Strukturiertes A1-B2 Curriculum nach internationalen Standards",
     "✓ Small batches for better attention": "✓ Kleine Gruppen für bessere Betreuung",
-    "✓ Physical and online classes": "✓ Präsenz- und Online-Kurse",
+    "✓ On-campus and online classes": "✓ Präsenz- und Online-Kurse",
     "✓ Certificate on completion": "✓ Zertifikat nach Abschluss",
     "✓ Support for exam preparation": "✓ Unterstützung bei der Prüfungsvorbereitung",
 
-    // Courses Page
-    "Curriculum": "Lehrplan",
-    "Our Courses": "Unsere Kurse",
-    "Choose your level from A1 (beginner) to B2 (upper intermediate). Each course includes structured lessons and practice.": "Wählen Sie Ihr Niveau von A1 (Anfänger) bis B2 (obere Mittelstufe). Jeder Kurs umfasst strukturierte Lektionen und Übungen.",
+    // Courses and level details
+    "Our German Language Programmes": "Unsere Deutschkurse",
+    "Your path to": "Dein Weg zu",
+    "German proficiency": "sicherem Deutsch",
+    "Compare A1 to B2 and choose the right level for you.": "Vergleiche die Kurse von A1 bis B2 und finde dein Niveau.",
     "Beginner": "Anfänger",
-    "A1 German": "Deutsch A1",
-    "Learn basics: greetings, numbers, simple sentences, and everyday vocabulary.": "Lernen Sie die Grundlagen: Begrüßungen, Zahlen, einfache Sätze und Alltagswortschatz.",
-    "View Details": "Details ansehen",
-    "Elementary": "Grundkenntnisse",
-    "A2 German": "Deutsch A2",
-    "Build on A1 with more grammar, common situations, and short texts.": "Bauen Sie auf A1 auf mit mehr Grammatik, alltäglichen Situationen und kurzen Texten.",
+    "Elementary": "Grundstufe",
     "Intermediate": "Mittelstufe",
-    "B1 German": "Deutsch B1",
-    "Discuss familiar topics, understand main points of clear standard input.": "Diskutieren Sie vertraute Themen, verstehen Sie die Hauptpunkte von klaren Standardeingaben.",
     "Upper intermediate": "Obere Mittelstufe",
-    "B2 German": "Deutsch B2",
-    "Fluency in most situations, abstract topics, and detailed texts.": "Fließende Sprachkenntnisse in den meisten Situationen, zu abstrakten Themen und in detaillierten Texten.",
-
-    // Specific Course Pages
+    "No prior knowledge required": "Keine Vorkenntnisse nötig",
+    "Pass GLH’s A1 exam": "GLH-Prüfung A1 bestehen",
+    "Pass GLH’s A2 exam": "GLH-Prüfung A2 bestehen",
+    "Pass GLH’s B1 exam": "GLH-Prüfung B1 bestehen",
+    "View Details": "Details ansehen",
+    "Admission requirements": "Zulassungsvoraussetzungen",
+    "You need Intermediate education or an equivalent qualification. For A2, B1 and B2, you must pass GLH’s internal exam for the previous level, even if you hold an external certificate.": "Du brauchst einen Intermediate-Abschluss oder eine gleichwertige Qualifikation. Für A2, B1 und B2 musst du die interne GLH-Prüfung der vorherigen Stufe bestehen, auch wenn du bereits ein externes Zertifikat hast.",
+    "Class schedule and fees": "Kurszeiten und Gebühren",
+    "Classes run Monday to Friday for two hours a day. Study on campus in Islamabad at any level or join live online classes for A1, A2 and B1. Fees and duration are the same for both formats.": "Der Unterricht findet montags bis freitags zwei Stunden täglich statt. In Islamabad bieten wir alle Stufen in Präsenz an, A1, A2 und B1 auch live online. Gebühren und Dauer sind bei beiden Formaten gleich.",
+    "Our Comprehensive Language Curriculum": "Unser umfassender Lehrplan",
+    "In small groups, you’ll work with several instructors and receive individual feedback in six areas.": "In kleinen Gruppen lernst du bei mehreren Lehrkräften und erhältst individuelles Feedback in sechs Bereichen.",
+    "Reading": "Leseverständnis",
+    "Listening": "Hörverständnis",
+    "Writing": "Schriftlicher Ausdruck",
+    "Speaking": "Mündlicher Ausdruck",
+    "Grammar": "Sprachstruktur",
+    "Translation": "Sprachmittlung",
+    "Find the main idea and pick out details in messages, articles and longer texts.": "Erkenne Kernaussagen und Details in Nachrichten, Artikeln und längeren Texten.",
+    "Follow conversations, announcements and instructions in everyday life and at work.": "Verstehe Gespräche, Durchsagen und Anweisungen im Alltag und im Beruf.",
+    "Organise your ideas and write clear messages, emails and longer texts.": "Ordne deine Gedanken und schreibe verständliche Nachrichten, E-Mails und längere Texte.",
+    "Work on pronunciation and fluency as you ask questions and share opinions.": "Übe deine Aussprache und sprich flüssiger, wenn du Fragen stellst und deine Meinung äußerst.",
+    "Learn how word order, verb forms and cases shape the meaning of a sentence.": "Lerne, wie Wortstellung, Verbformen und Fälle die Bedeutung eines Satzes bestimmen.",
+    "Compare expressions in two languages and practise conveying the same meaning accurately.": "Vergleiche Ausdrücke in zwei Sprachen und übe, ihre Bedeutung genau wiederzugeben.",
+    "Our philosophy": "Unsere Philosophie",
+    "Beyond Examination Preparation": "Über die Prüfungsvorbereitung hinaus",
+    "As you prepare for the Goethe-Zertifikat and telc Deutsch exams, you’ll also practise using German in situations you’ll face at university, at work and in daily life.": "Während der Vorbereitung auf das Goethe-Zertifikat und telc Deutsch übst du auch, wie du Deutsch im Studium, im Beruf und im Alltag einsetzt.",
+    "GLH assesses grammar and translation separately alongside reading, listening, writing and speaking. Your instructors use these assessments to show you where a sentence needs work, how to choose a more precise word and how to express the same idea naturally in conversation.": "Neben Lesen, Hören, Schreiben und Sprechen prüft GLH auch Grammatik und Übersetzung gesondert. Deine Lehrkräfte zeigen dir anhand der Ergebnisse, wie du Sätze verbesserst, genauere Wörter findest und denselben Gedanken im Gespräch natürlich ausdrückst.",
+    "Course materials": "Kursmaterialien",
+    "Learn with the Right Resources": "Die richtigen Lernmaterialien",
+    "Prescribed textbooks, workbooks and supplementary notes are included in the course fee.": "Die Kursgebühr umfasst alle vorgeschriebenen Lehrbücher, Arbeitshefte und ergänzenden Unterlagen.",
+    "Level": "Stufe",
+    "Textbook": "Lehrbuch",
+    "Additional material": "Zusatzmaterial",
+    "Grammatik workbook (A1–B1) & notes": "Grammatik-Arbeitsheft (A1–B1) und Unterlagen",
+    "Supplementary notes": "Ergänzende Unterlagen",
+    "Course completion": "Kursabschluss",
+    "Recognising Your Progress": "Dein Lernerfolg",
+    "Upon completing a level, students undertake an internal final examination assessing reading, listening, writing, speaking, grammar and translation.": "Am Ende jeder Stufe gibt es eine interne Prüfung in Lesen, Hören, Schreiben, Sprechen, Grammatik und Übersetzung.",
+    "To receive a GLH course completion certificate, you need an overall exam score of at least": "Für ein GLH-Abschlusszertifikat brauchst du ein Prüfungsergebnis von mindestens",
+    "and at least 80% attendance.": "und mindestens 80 % Anwesenheit.",
+    "The GLH certificate is separate from internationally recognised Goethe-Zertifikat and telc Deutsch certificates.": "Das GLH-Zertifikat ist unabhängig von den international anerkannten Zertifikaten Goethe-Zertifikat und telc Deutsch.",
+    "All courses": "Alle Kurse",
+    "On-campus Classes": "Präsenzunterricht",
+    "Online Classes": "Online-Unterricht",
+    "Apply for On-campus Classes": "Zum Präsenzkurs anmelden",
+    "Apply Online": "Zum Onlinekurs anmelden",
+    "Currently Ongoing Batches": "Laufende Kurse",
+    "Live online batches": "Live-Onlinekurse",
+    "Morning": "Vormittags",
+    "Afternoon": "Nachmittags",
+    "Evening": "Abends",
+    "Course fee": "Kursgebühr",
+    "Monday to Friday": "Montag bis Freitag",
+    "2 hours per day": "2 Stunden pro Tag",
+    "Entry requirement": "Voraussetzung",
+    "Explore the curriculum": "Zum Lehrplan",
+    "Learning at B2": "Lernen auf B2-Niveau",
+    "We recommend on-campus classes at B2 so you can practise detailed discussions and get immediate feedback from your instructors.": "Für B2 empfehlen wir Präsenzunterricht, damit du ausführliche Diskussionen üben kannst und direktes Feedback von deinen Lehrkräften bekommst.",
+    "Live online classes are available for A1, A2 and B1.": "Live-Onlinekurse gibt es für A1, A2 und B1.",
+    "Contact GLH": "GLH kontaktieren",
+    "On-campus and online classes": "Präsenz- und Onlinekurse",
     "A1 German Course": "Deutschkurs A1",
+    "Learn to introduce yourself, ask for directions and handle everyday conversations. You’ll practise pronunciation, basic grammar and the words you need for daily life.": "Lerne, dich vorzustellen, nach dem Weg zu fragen und einfache Alltagsgespräche zu führen. Dabei übst du die Aussprache, die Grundlagen der Grammatik und wichtige Wörter für den Alltag.",
     "A2 German Course": "Deutschkurs A2",
+    "Build on A1 by talking about your routines, making plans and writing short messages. You’ll expand your vocabulary and learn to connect ideas in longer sentences.": "Erzähle von deinem Alltag, mache Pläne und schreibe kurze Nachrichten. Du erweiterst deinen Wortschatz und lernst, Gedanken in längeren Sätzen zu verbinden.",
     "B1 German Course": "Deutschkurs B1",
+    "Describe experiences, explain your opinions and follow the main points of conversations. Practise using German independently at work, in class and in everyday situations.": "Beschreibe Erfahrungen, begründe deine Meinung und verstehe die wichtigsten Punkte eines Gesprächs. Du übst, Deutsch bei der Arbeit, im Unterricht und im Alltag selbstständig anzuwenden.",
     "B2 German Course": "Deutschkurs B2",
-    "Physical Classes": "Präsenzunterricht",
-    "Currently Ongoing Batches": "Aktuell laufende Kurse",
-    "Morning: 9:30 to 11:30": "Vormittags: 9:30 bis 11:30",
-    "Afternoon: 11:30 to 1:30": "Nachmittags: 11:30 bis 13:30",
-    "Evening: 3:30 to 5:30": "Abends: 15:30 bis 17:30",
-    "Morning 1: 9:30 to 11:30": "Vormittags 1: 9:30 bis 11:30",
-    "Morning 2: 9:30 to 11:30": "Vormittags 2: 9:30 bis 11:30",
-    "Online Classes": "Online-Kurse",
-    "Online classes available anytime.": "Online-Kurse sind jederzeit verfügbar.",
-    "Apply Physical": "Für Präsenzunterricht bewerben",
-    "Apply Online": "Online bewerben",
-    "New Batch Starts From ": "Neue Kurse beginnen ab ",
-    " (Timings - ": " (Zeiten - ",
-    "New Batch starts soon": "Neuer Kurs beginnt bald",
-    ". Admission test for A2 is on ": ". Der Aufnahmetest für A2 ist am ",
-    "A1 New Batch Starts from 24th Feb": "Ein neuer A1-Kurs beginnt am 24. Februar",
-    "New Batch will start from ": "Ein neuer Kurs beginnt ab ",
-    ".": ".",
+    "Discuss complex topics, follow detailed arguments and write clear, structured texts. You’ll practise choosing precise vocabulary for academic and professional settings.": "Diskutiere komplexe Themen, folge ausführlichen Argumenten und schreibe klar strukturierte Texte. Du übst, passende Wörter für Studium und Beruf zu wählen.",
 
     // Achievements
     "Our impact": "Unser Einfluss",
@@ -393,7 +388,7 @@ let currentLang = localStorage.getItem('glh_lang') || 'en';
 function storeOriginalText(node) {
   if (node.nodeType === Node.TEXT_NODE) {
     const text = node.textContent.trim();
-    if (text.length > 0 && translations['en'][text]) {
+    if (text.length > 0 && Object.hasOwn(translations.de, text)) {
       node._originalText = text;
     }
   } else if (node.nodeType === Node.ELEMENT_NODE) {
@@ -406,8 +401,8 @@ function storeOriginalText(node) {
 
 function translateNode(node, lang) {
   if (node.nodeType === Node.TEXT_NODE) {
-    if (node._originalText && translations[lang][node._originalText]) {
-      node.textContent = node.textContent.replace(node.textContent.trim(), translations[lang][node._originalText]);
+    if (node._originalText) {
+      node.textContent = node.textContent.replace(node.textContent.trim(), lang === 'en' ? node._originalText : translations.de[node._originalText]);
     }
   } else if (node.nodeType === Node.ELEMENT_NODE) {
     if (node.tagName !== 'SCRIPT' && node.tagName !== 'STYLE') {
@@ -417,6 +412,7 @@ function translateNode(node, lang) {
 }
 
 function applyTranslation(lang) {
+  document.documentElement.lang = lang;
   translateNode(document.body, lang);
   
   // Update toggle button text if exists

@@ -46,77 +46,103 @@
     </div>
   </header>
 
-  <main id="courses" class="section-muted min-h-[60vh]">
-    <div class="max-w-5xl mx-auto px-4 py-16">
-      <p class="section-label mb-2">Curriculum</p>
-      <h1 class="page-title text-3xl md:text-4xl font-bold text-black mb-4">Our Courses</h1>
-      <p class="text-gray-700 text-lg mb-12 max-w-2xl">Choose your level from A1 (beginner) to B2 (upper intermediate). Compare the course duration and fees, then explore the level that fits your goals.</p>
+  <main class="course-page">
+    <header class="course-intro">
+      <p class="section-label">Our German Language Programmes</p>
+      <h1>Your path to <span>German proficiency</span></h1>
+      <p>Compare A1 to B2 and choose the right level for you.</p>
+    </header>
 
-      <section class="grid md:grid-cols-2 gap-6 mb-12" aria-labelledby="admission-heading">
-        <div class="card-academy p-6">
-          <p class="section-label">Admission requirements</p>
-          <h2 id="admission-heading" class="text-2xl font-bold mb-4">Start at the right level</h2>
-          <p class="text-gray-700 mb-4">Applicants must have successfully completed Intermediate education or an equivalent qualification.</p>
-          <ul class="space-y-2 text-gray-700">
-            <li><strong>A1:</strong> No prior knowledge required.</li>
-            <li><strong>A2:</strong> Pass the GLH internal A1 examination.</li>
-            <li><strong>B1:</strong> Pass the GLH internal A2 examination.</li>
-            <li><strong>B2:</strong> Pass the GLH internal B1 examination.</li>
-          </ul>
-        </div>
-        <div class="card-academy p-6">
-          <p class="section-label">Flexible learning</p>
-          <h2 class="text-2xl font-bold mb-4">Choose how you learn</h2>
-          <p class="text-gray-700 mb-3"><strong>On-campus:</strong> Direct instructor interaction, personal guidance and collaborative practice.</p>
-          <p class="text-gray-700 mb-3"><strong>Online:</strong> Structured learning available for A1, A2 and B1.</p>
-          <p class="text-gray-700"><strong>B2:</strong> On-campus learning is recommended for advanced communication practice and direct interaction.</p>
+    <div class="course-wrap">
+      <section id="courses" class="course-grid" aria-label="Course levels and fees">
+        <a class="course-card level-a1" href="course-a1.html">
+          <h2><strong>A1</strong> Beginner</h2>
+          <div class="course-card__body">
+            <span class="course-entry"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21v-7Q2 14 2 5q10 0 10 9 0-11 10-11 0 10-10 11M6 21h12"/></svg> No prior knowledge required</span>
+            <span>2.5 months · 55 sessions</span>
+            <strong>PKR 50,000</strong>
+            <span class="course-card__link">View Details</span>
+          </div>
+        </a>
+        <a class="course-card level-a2" href="course-a2.html">
+          <h2><strong>A2</strong> Elementary</h2>
+          <div class="course-card__body">
+            <span class="course-entry"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5H5v16h14V5h-4M9 3h6v4H9zM8 14l3 3 5-6"/></svg> Pass GLH’s A1 exam</span>
+            <span>2.5 months · 55 sessions</span>
+            <strong>PKR 50,000</strong>
+            <span class="course-card__link">View Details</span>
+          </div>
+        </a>
+        <a class="course-card level-b1" href="course-b1.html">
+          <h2><strong>B1</strong> Intermediate</h2>
+          <div class="course-card__body">
+            <span class="course-entry"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5H5v16h14V5h-4M9 3h6v4H9zM8 14l3 3 5-6"/></svg> Pass GLH’s A2 exam</span>
+            <span>3 months · 60 sessions</span>
+            <strong>PKR 60,000</strong>
+            <span class="course-card__link">View Details</span>
+          </div>
+        </a>
+        <a class="course-card level-b2" href="course-b2.html">
+          <h2><strong>B2</strong> Upper intermediate</h2>
+          <div class="course-card__body">
+            <span class="course-entry"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5H5v16h14V5h-4M9 3h6v4H9zM8 14l3 3 5-6"/></svg> Pass GLH’s B1 exam</span>
+            <span>3 months · 60 sessions</span>
+            <strong>PKR 60,000</strong>
+            <span class="course-card__link">View Details</span>
+          </div>
+        </a>
+      </section>
+
+      <div class="course-info">
+        <section>
+          <h2>Admission requirements</h2>
+          <p>You need Intermediate education or an equivalent qualification. For A2, B1 and B2, you must pass GLH’s internal exam for the previous level, even if you hold an external certificate.</p>
+        </section>
+        <section>
+          <h2>Class schedule and fees</h2>
+          <p>Classes run Monday to Friday for two hours a day. Study on campus in Islamabad at any level or join live online classes for A1, A2 and B1. Fees and duration are the same for both formats.</p>
+        </section>
+      </div>
+
+      <section id="curriculum" class="curriculum" aria-labelledby="curriculum-heading">
+        <h2 id="curriculum-heading">Our Comprehensive Language Curriculum</h2>
+        <p>In small groups, you’ll work with several instructors and receive individual feedback in six areas.</p>
+        <div class="skill-grid">
+          <article>
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5q4-2 9 1 5-3 9-1v14q-4-2-9 1-5-3-9-1zM12 6v14"/></svg> <span lang="de">Lesen</span> <small>Reading</small></h3>
+            <p>Find the main idea and pick out details in messages, articles and longer texts.</p>
+          </article>
+          <article>
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 15v-3a9 9 0 1 1 18 0v3M3 13h4v7H5a2 2 0 0 1-2-2zM21 13h-4v7h2a2 2 0 0 0 2-2z"/></svg> <span lang="de">Hören</span> <small>Listening</small></h3>
+            <p>Follow conversations, announcements and instructions in everyday life and at work.</p>
+          </article>
+          <article>
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 16 13-13 4 4-13 13-5 1zM14 6l4 4M13 20h8"/></svg> <span lang="de">Schreiben</span> <small>Writing</small></h3>
+            <p>Organise your ideas and write clear messages, emails and longer texts.</p>
+          </article>
+          <article>
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h13v10H8l-5 4zM19 9h2v12l-4-4h-5"/></svg> <span lang="de">Sprechen</span> <small>Speaking</small></h3>
+            <p>Work on pronunciation and fluency as you ask questions and share opinions.</p>
+          </article>
+          <article>
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5H5v16h14V5h-4M9 3h6v4H9zM8 12h8M8 16h5"/></svg> <span lang="de">Grammatik</span> <small>Grammar</small></h3>
+            <p>Learn how word order, verb forms and cases shape the meaning of a sentence.</p>
+          </article>
+          <article>
+            <h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h12M8 3v3m3 0q-1 8-8 11m2-8q2 4 6 6m1 6 5-12 5 12m-8-4h6"/></svg> <span lang="de">Übersetzung</span> <small>Translation</small></h3>
+            <p>Compare expressions in two languages and practise conveying the same meaning accurately.</p>
+          </article>
         </div>
       </section>
 
-      <div class="grid md:grid-cols-2 gap-6">
-        <article class="card-academy course-card block overflow-hidden">
-          <div class="course-card__visual"><img class="course-card__art" src="assets/images/neon-mosque-monument-skyline.png" alt="Neon illustration of Faisal Mosque and the Brandenburg Gate" width="1366" height="768" loading="lazy" decoding="async"></div>
-          <div class="p-6">
-            <span class="text-xs font-semibold text-orange-500 uppercase tracking-wider">Beginner</span>
-            <h2 class="text-xl font-bold text-black mt-1 mb-3">A1 German</h2>
-            <p class="text-gray-600 text-sm mb-4">Learn basics: greetings, numbers, simple sentences, and everyday vocabulary.</p>
-            <div class="flex flex-wrap gap-2 mb-5"><span class="course-card__badge">2 months · 55 sessions</span><span class="course-card__badge">PKR 50,000</span></div>
-            <a href="course-a1.html" class="btn-primary text-sm py-2.5 px-4 inline-flex">View Details</a>
-          </div>
-        </article>
-        <article class="card-academy course-card block overflow-hidden">
-          <div class="course-card__visual"><img class="course-card__art" src="assets/images/neon-mosque-monument-skyline.png" alt="Neon illustration of Faisal Mosque and the Brandenburg Gate" width="1366" height="768" loading="lazy" decoding="async"></div>
-          <div class="p-6">
-            <span class="text-xs font-semibold text-orange-500 uppercase tracking-wider">Elementary</span>
-            <h2 class="text-xl font-bold text-black mt-1 mb-3">A2 German</h2>
-            <p class="text-gray-600 text-sm mb-4">Build on A1 with more grammar, common situations, and short texts.</p>
-            <div class="flex flex-wrap gap-2 mb-5"><span class="course-card__badge">2 months · 55 sessions</span><span class="course-card__badge">PKR 50,000</span></div>
-            <a href="course-a2.html" class="btn-primary text-sm py-2.5 px-4 inline-flex">View Details</a>
-          </div>
-        </article>
-        <article class="card-academy course-card block overflow-hidden">
-          <div class="course-card__visual"><img class="course-card__art" src="assets/images/neon-mosque-monument-skyline.png" alt="Neon illustration of Faisal Mosque and the Brandenburg Gate" width="1366" height="768" loading="lazy" decoding="async"></div>
-          <div class="p-6">
-            <span class="text-xs font-semibold text-orange-500 uppercase tracking-wider">Intermediate</span>
-            <h2 class="text-xl font-bold text-black mt-1 mb-3">B1 German</h2>
-            <p class="text-gray-600 text-sm mb-4">Discuss familiar topics, understand main points of clear standard input.</p>
-            <div class="flex flex-wrap gap-2 mb-5"><span class="course-card__badge">3 months · 60 sessions</span><span class="course-card__badge">PKR 60,000</span></div>
-            <a href="course-b1.html" class="btn-primary text-sm py-2.5 px-4 inline-flex">View Details</a>
-          </div>
-        </article>
-        <article class="card-academy course-card block overflow-hidden">
-          <div class="course-card__visual"><img class="course-card__art" src="assets/images/neon-mosque-monument-skyline.png" alt="Neon illustration of Faisal Mosque and the Brandenburg Gate" width="1366" height="768" loading="lazy" decoding="async"></div>
-          <div class="p-6">
-            <span class="text-xs font-semibold text-orange-500 uppercase tracking-wider">Upper intermediate</span>
-            <h2 class="text-xl font-bold text-black mt-1 mb-3">B2 German</h2>
-            <p class="text-gray-600 text-sm mb-4">Fluency in most situations, abstract topics, and detailed texts.</p>
-            <div class="flex flex-wrap gap-2 mb-5"><span class="course-card__badge">3 months · 60 sessions</span><span class="course-card__badge">PKR 60,000</span></div>
-            <a href="course-b2.html" class="btn-primary text-sm py-2.5 px-4 inline-flex">View Details</a>
-          </div>
-        </article>
-      </div>
+      <section class="exam-section" aria-labelledby="exam-heading">
+        <p class="section-label">Our philosophy</p>
+        <h2 id="exam-heading">Beyond Examination Preparation</h2>
+        <p>As you prepare for the Goethe-Zertifikat and telc Deutsch exams, you’ll also practise using German in situations you’ll face at university, at work and in daily life.</p>
+        <p>GLH assesses grammar and translation separately alongside reading, listening, writing and speaking. Your instructors use these assessments to show you where a sentence needs work, how to choose a more precise word and how to express the same idea naturally in conversation.</p>
+      </section>
 
-      <section class="grid md:grid-cols-2 gap-6 mt-12" aria-label="Course resources and certification">
+      <section class="grid md:grid-cols-2 gap-6 mt-12 course-resources" aria-label="Course resources and certification">
         <div class="card-academy p-6">
           <p class="section-label">Course materials</p>
           <h2 class="text-2xl font-bold mb-4">Learn with the Right Resources</h2>
@@ -137,7 +163,7 @@
           <p class="section-label">Course completion</p>
           <h2 class="text-2xl font-bold mb-4">Recognising Your Progress</h2>
           <p class="text-gray-700 mb-4">Upon completing a level, students undertake an internal final examination assessing reading, listening, writing, speaking, grammar and translation.</p>
-          <p class="text-gray-700 mb-4">A minimum overall score of <strong>60%</strong> earns a German Learning Hub course completion certificate for that language level.</p>
+          <p class="text-gray-700 mb-4">To receive a GLH course completion certificate, you need an overall exam score of at least <strong>60%</strong> and at least 80% attendance.</p>
           <p class="text-gray-700">The GLH certificate is separate from internationally recognised Goethe-Zertifikat and telc Deutsch certificates.</p>
         </div>
       </section>
@@ -156,6 +182,6 @@
 
   <script src="assets/js/modal.js"></script>
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/i18n.js?v=3"></script>
+  <script src="assets/js/i18n.js?v=4"></script>
 </body>
 </html>

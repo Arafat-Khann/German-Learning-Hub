@@ -7,8 +7,8 @@ with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)
     page = browser.new_page()
     page.goto(URL, timeout=30000)
-    # Click the Apply Physical button
-    page.click("text=Apply Physical")
+    # Click the Apply for On-campus Classes button
+    page.click("text=Apply for On-campus Classes")
     # Wait for modal
     page.wait_for_selector('#rules-modal', timeout=5000)
     title = page.text_content('#rules-modal-title')
